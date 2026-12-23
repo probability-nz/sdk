@@ -54,6 +54,9 @@ export function parseHashProps(hash: string) {
   const [id, extra] = params.getAll('doc');
   if (!id || extra !== undefined || !projectId.test(id))
     throw Error('Missing or invalid project URL.');
+  // Play currently requires a relay. A future local MessagePort handshake
+  // will likely follow Tiny Patchwork's getRepoChannel() outside this parser.
+  // https://github.com/inkandswitch/patchwork-system/blob/bfeb85aa24cee6a4d9573a4604bbd73964480ed3/sites/tiny-patchwork/src/main.ts#L72-L76
   const sync = params.getAll('sync').map(relay);
   const delegation = params.get('delegation') ?? undefined;
   return { doc: `automerge:${id}` as const, sync, delegation };

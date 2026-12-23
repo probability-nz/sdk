@@ -5,7 +5,8 @@
 > Pin the SDK revision you test with your game.
 
 [Probability](https://probability.nz) plugins receive their project and
-relay addresses in the URL fragment. The SDK exports one synchronous
+relay addresses in the URL fragment. Play only launches plugins on tables
+with a configured sync server. The SDK exports one synchronous
 parser and three TypeScript types with no runtime dependencies.
 
 ```ts
