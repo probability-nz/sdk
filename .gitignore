@@ -15,10 +15,5 @@ tmp/
 test-results/
 *.tsbuildinfo
 coverage/
-packages/docs/src/content/docs/react/
-packages/docs/src/content/docs/lib/
-packages/docs/src/content/docs/types/
-packages/docs/dist/
-packages/docs/.astro/
 .claude/
 .generated/

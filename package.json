@@ -1,24 +1,21 @@
 {
-  "private": true,
-  "packageManager": "pnpm@10.24.0",
-  "engines": {
-    "node": ">=22"
-  },
+  "name": "@probability-nz/sdk",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "packageManager": "pnpm@12.29.0",
+  "files": [
+    "src",
+    "NOTICE.md"
+  ],
+  "exports": "./src/index.ts",
   "scripts": {
-    "build": "turbo build",
-    "lint": "turbo lint",
-    "test": "turbo test",
-    "test:e2e": "pnpm --filter example-plugin test:e2e",
-    "fmt": "oxfmt --write packages/ examples/",
-    "fmt:check": "oxfmt --check packages/ examples/",
-    "clean": "rm -rf packages/*/dist node_modules/.cache .turbo"
+    "build": "tsc --noEmit",
+    "lint": "oxlint src test",
+    "test": "node --test test/*.test.mjs"
   },
   "devDependencies": {
-    "@playwright/test": "^1.60.0",
-    "oxfmt": "^0.38.0",
-    "oxlint": "^1.61.0",
-    "oxlint-tsgolint": "^0.16.0",
-    "tsx": "^4.21.0",
-    "turbo": "^2.9.6"
+    "oxlint": "1.98.0",
+    "typescript": "7.1.2"
   }
 }
