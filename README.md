@@ -30,6 +30,14 @@ the table. A null tuple withdraws the branch. Replace whole tuples when
 writing. `Game` and `Piece` default to plain strings. Supply a scalar type
 such as `Game<ImmutableString>` when working with live Automerge data.
 
+A piece's optional `variant` selects one exact name from the model's
+`KHR_materials_variants` extension. For example, set `piece.variant = new
+ImmutableString('blue')` on a live Ur gem. Delete the field to restore the
+default materials. Other pieces sharing the model keep their selections.
+
+Play recognizes the boolean tags `@garbo-succus/private-play-area` and
+`@garbo-succus/ulexite` for private areas and Ulexite pieces.
+
 [Ur’s plugin branch](https://github.com/garbo-succus/ur/tree/prototype/game-plugins) provides its own networking and
 game logic. It can consume this checkout directly as `../sdk`.
 

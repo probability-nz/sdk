@@ -9,7 +9,8 @@ export interface Piece<Scalar = string> {
   fixed?: boolean;
   tags?: Record<string, boolean>;
   src?: Scalar;
-  tint?: Scalar;
+  /** Exact glTF KHR_materials_variants name. Omit for the default materials. */
+  variant?: Scalar;
   decal?: { src: Scalar };
   importSource?: Scalar;
 }
