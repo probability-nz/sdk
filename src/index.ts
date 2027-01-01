@@ -16,7 +16,7 @@ export interface Piece<Scalar = string> {
 
 /** Raw probability.am document, keyed by permanent piece IDs. */
 export type Game<Scalar = string> = {
-  '@patchwork': { type: 'probability1' };
+  '@patchwork': { type: 'probability' };
   title?: string;
   pieces: Record<string, Piece<Scalar>>;
 };
